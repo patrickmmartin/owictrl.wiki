@@ -28,3 +28,7 @@ Hence, some canned moves could be easily put together on top of the primitives o
 * fairly steady backwards/forwards gripper motion - M3 + M4 moving in opposite directions
 * gripper pitch up/down motion - M2 + M4 moving in opposite directions
  
+## other thoughts on movement
+* speed control - sending small blips might work ?
+* reset?
+* position dependent motion (would need speed control?) for smoother motion?
