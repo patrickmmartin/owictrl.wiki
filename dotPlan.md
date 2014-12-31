@@ -12,14 +12,19 @@ M3 elbow pitch
 M4 shoulder pitch
 M5 base direction
 
-## thoughts on motion types
+## motion types
 M2 - M4 have identical gearing and similar distances to the fulcrums so synchronised motions (which are possible) can lead to quite effective linear travel up/down with just full on.
 Hence, some canned moves could be easily put together on top of the primitives of off / forwards / backwards. 
 
+### base motion types
+* gripper open/close
+* wrist pitch up/down
+* elbow pitch up/down
+* shoulder pitch up/down
+* base clockwise / anticlockwise
 
-
-
-
-
-
-
+### synchronised motion types
+* fairly steady up/down gripper motion - M2 + M3 moving in opposite directions
+* fairly steady backwards/forwards gripper motion - M3 + M4 moving in opposite directions
+* gripper pitch up/down motion - M2 + M4 moving in opposite directions
+ 
