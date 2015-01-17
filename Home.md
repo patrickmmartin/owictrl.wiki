@@ -13,12 +13,12 @@ This gadget has a USB interface and a control program that
 # Plan
 The world needs a raspberry pi/ FOSS compatible starter pack, apparently
 
+#Links
+## [dotPlan](dotPlan)
+
 # Inspiration
 http://raspberrypi.stackexchange.com/questions/258/how-to-program-a-usb-device-with-debian-python
 https://www.youtube.com/watch?v=UJUbOWDlbWs
 http://notbrainsurgery.livejournal.com/38622.html
-
-#Links
-## [dotPlan](dotPlan)
 
 
