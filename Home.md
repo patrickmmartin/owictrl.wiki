@@ -17,8 +17,9 @@ The world needs a raspberry pi/ FOSS compatible starter pack, apparently
 
 [Video of raspberry pi putting the arm through its paces](https://www.youtube.com/watch?v=NilOLq44UAU)
 
-#Links
-## [dotPlan](dotPlan)
+# Links
+* [dotPlan](dotPlan)
+* [EdgeArm] the arm described
 
 # Inspiration
 * http://raspberrypi.stackexchange.com/questions/258/how-to-program-a-usb-device-with-debian-python
