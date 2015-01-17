@@ -21,8 +21,8 @@ The world needs a raspberry pi/ FOSS compatible starter pack, apparently
 ## [dotPlan](dotPlan)
 
 # Inspiration
-http://raspberrypi.stackexchange.com/questions/258/how-to-program-a-usb-device-with-debian-python
-https://www.youtube.com/watch?v=UJUbOWDlbWs
-http://notbrainsurgery.livejournal.com/38622.html
+* http://raspberrypi.stackexchange.com/questions/258/how-to-program-a-usb-device-with-debian-python
+* https://www.youtube.com/watch?v=UJUbOWDlbWs
+* http://notbrainsurgery.livejournal.com/38622.html
 
 
