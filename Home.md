@@ -13,6 +13,10 @@ This gadget has a USB interface and a control program that
 # Plan
 The world needs a raspberry pi/ FOSS compatible starter pack, apparently
 
+# Teaser
+
+[Video of raspberry pi putting the arm through its paces](https://www.youtube.com/watch?v=NilOLq44UAU)
+
 #Links
 ## [dotPlan](dotPlan)
 
