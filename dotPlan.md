@@ -12,6 +12,8 @@ The motor terminology is
 * M4 shoulder pitch
 * M5 base direction
 
+see #1, #2
+
 ## motion types
 M2 - M4 have identical gearing and similar distances to the fulcrums so synchronised motions (which are possible) can lead to quite effective linear travel up/down with just full on.
 Hence, some canned moves could be easily put together on top of the primitives of off / forwards / backwards. 
