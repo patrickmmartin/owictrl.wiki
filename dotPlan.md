@@ -4,7 +4,7 @@ The robot arm is 5 axes of fun, though it does not have sensors, so any project 
 
 # movement
 
-# motors
+## motors
 The motor terminology is
 * M1 grabber open/close
 * M2 wrist pitch
@@ -29,12 +29,10 @@ Hence, some canned moves could be easily put together on top of the primitives o
 * gripper pitch up/down motion - M2 + M4 moving in opposite directions
  
 ## other thoughts on movement
-* speed control - sending small blips might work ?
-* reset - for emergencies see - 
-    
+### speed control - sending small blips might work ?
+## reset - for emergencies see - 
     sudo ./stoparm.py
-    
-* position dependent motion (would need speed control?) for smoother motion?
+## position dependent motion (would need speed control?) for smoother motion?
 
 ## Usage improvements
 * Currently armdemo.py has to be run under sudo, which I'd like to understand how to avoid
