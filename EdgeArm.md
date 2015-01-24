@@ -2,7 +2,7 @@
 Brief overview - online shops will have better pictures
 ## Motors
 These actually have gearboxes and hence unlimited travel, but the arm design constrains some axes more than others.
-The travel is around 12 degress per second at full speed, with 10% or so variation in the two directions.
+The travel is around 12 degrees per second at full speed, with 10% or so variation in the two directions.
 ### Motor listing
 5 motor, with 4 axes - the last powers the grabber
 * Base - 270 degrees - 21 seconds for full traverse 
