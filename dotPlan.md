@@ -30,7 +30,8 @@ Hence, some canned moves could be easily put together on top of the primitives o
  
 ## other thoughts on movement
 * speed control - sending small blips might work ?
-* reset?
+* reset - for emergencies see - 
+    sudo ./stoparm.py
 * position dependent motion (would need speed control?) for smoother motion?
 
 ## Usage improvements
