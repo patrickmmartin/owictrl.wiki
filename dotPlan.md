@@ -37,7 +37,8 @@ The more useful application might be to provide differential drive to different 
 ## position dependent motion (would need speed control?) for smoother motion?
 ## should the high-level moves be specified in terms of angle traversed over time
 This would allow the drive pulses to be calculated in terms of a given mark-space ratio for all the axes to be sent to the axes.
-If a pulse is intended to be a guaranteed angular traversal, then it would be most important for the total number of pulses to be as per calculated - i.e. guaranteed delivery versus guaranteed latency
+If a pulse is intended to be a guaranteed angular traversal, then it would be most important for the total number of pulses to be as per calculated - i.e. guaranteed delivery versus guaranteed latency.
+Also, to avoid "kinks" the quantum should be small enough to be a fraction of a degree.
 
 ## Usage improvements
 * Currently armdemo.py has to be run under sudo, which I'd like to understand how to avoid
