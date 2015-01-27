@@ -1,6 +1,6 @@
 # Movement
 
-## Specfifying moves
+## Specifying moves
 
 Moves consist of a set of (total angle, duration) tuples for each motor.
 
@@ -15,6 +15,9 @@ Moves consist of a set of (total angle, duration) tuples for each motor.
          if current motor delta < pro rata specified delta:
             set output to motor bit
       output motor moves to device
+
+## Composing more complex moves
+  Any more complex moves can be constructed from those primitives, so a list that is processed sequentially will do
       wait 1 quantum 
      
 
