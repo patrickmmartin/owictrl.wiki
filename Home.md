@@ -19,6 +19,7 @@ The world needs a raspberry pi/ FOSS compatible starter pack, apparently
 
 # Links
 * [dotPlan](dotPlan)
+* [Utilities](Utilities)
 * [the arm described](EdgeArm)  
 
 # Inspiration
